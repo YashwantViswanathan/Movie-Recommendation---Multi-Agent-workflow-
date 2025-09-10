@@ -1,0 +1,13 @@
+
+pandas
+numpy
+scikit-learn
+sentence-transformers
+faiss-cpu
+transformers>=4.30
+torch
+wikipedia
+gradio
+tqdm
+python-dotenv
+openai
